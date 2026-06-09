@@ -1,0 +1,324 @@
+:root {
+  --bg: #fff8f6;
+  --surface: #ffffff;
+  --surface-soft: #fff1ef;
+  --text: #2f2725;
+  --muted: #786c67;
+  --border: #eadbd6;
+  --accent: #d9899c;
+  --accent-strong: #b85d76;
+  --shadow: 0 16px 42px rgba(89, 57, 48, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(217, 137, 156, 0.16), transparent 22rem),
+    linear-gradient(135deg, #fffaf8 0%, var(--bg) 52%, #f8eeee 100%);
+  color: var(--text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+.app-shell {
+  width: min(100% - 22px, 1040px);
+  margin: 0 auto;
+  padding: 24px 0;
+}
+
+.hero {
+  display: grid;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: var(--accent-strong);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1,
+h2 {
+  margin: 0;
+  line-height: 1.08;
+}
+
+h1 {
+  max-width: 760px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.45rem;
+}
+
+h2 {
+  font-size: 1.35rem;
+}
+
+.intro {
+  max-width: 560px;
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.date-card,
+.entry-panel,
+.history-section {
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(234, 219, 214, 0.9);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.date-card {
+  width: 100%;
+  border-radius: 20px;
+  padding: 16px;
+}
+
+.date-card span,
+.date-card strong {
+  display: block;
+}
+
+.date-card span {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.date-card strong {
+  margin-top: 6px;
+  font-size: 1.15rem;
+}
+
+.entry-panel,
+.history-section {
+  border-radius: 22px;
+  padding: 18px;
+}
+
+.entry-panel {
+  margin-bottom: 16px;
+}
+
+.panel-heading,
+.section-heading {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.save-status {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.gratitude-form {
+  display: grid;
+  gap: 14px;
+}
+
+.gratitude-form label {
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  gap: 10px;
+  align-items: start;
+}
+
+.gratitude-form label span {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--surface-soft);
+  color: var(--accent-strong);
+  font-weight: 800;
+}
+
+textarea {
+  width: 100%;
+  min-height: 104px;
+  resize: vertical;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--text);
+  padding: 15px;
+  line-height: 1.55;
+  outline: none;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+textarea:focus {
+  border-color: rgba(184, 93, 118, 0.7);
+  box-shadow: 0 0 0 4px rgba(217, 137, 156, 0.18);
+}
+
+textarea::placeholder {
+  color: #a99b96;
+}
+
+.actions {
+  display: grid;
+  gap: 10px;
+  margin-top: 2px;
+}
+
+.button {
+  width: 100%;
+  min-height: 46px;
+  border: 0;
+  border-radius: 999px;
+  padding: 0 18px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button-primary {
+  background: var(--accent-strong);
+  color: white;
+  box-shadow: 0 14px 28px rgba(184, 93, 118, 0.28);
+}
+
+.button-ghost {
+  background: #fff5f3;
+  color: var(--accent-strong);
+  border: 1px solid rgba(217, 137, 156, 0.35);
+}
+
+.history-list {
+  display: grid;
+  gap: 12px;
+}
+
+.history-item {
+  display: grid;
+  gap: 12px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.72);
+  padding: 16px;
+}
+
+.history-date {
+  color: var(--accent-strong);
+  font-weight: 800;
+}
+
+.history-item ol {
+  margin: 0;
+  padding-left: 22px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.empty-state {
+  margin: 0;
+  border: 1px dashed rgba(184, 93, 118, 0.35);
+  border-radius: 18px;
+  background: rgba(255, 241, 239, 0.7);
+  color: var(--muted);
+  padding: 18px;
+  line-height: 1.6;
+}
+
+@media (min-width: 640px) {
+  .app-shell {
+    width: min(100% - 48px, 1040px);
+    padding: 40px 0;
+  }
+
+  h1 {
+    font-size: clamp(3.2rem, 7vw, 5.6rem);
+  }
+
+  h2 {
+    font-size: 1.7rem;
+  }
+
+  .hero {
+    gap: 24px;
+    margin-bottom: 26px;
+  }
+
+  .entry-panel,
+  .history-section {
+    border-radius: 28px;
+    padding: 28px;
+  }
+
+  .panel-heading,
+  .section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+  }
+
+  .actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+  }
+
+  .button {
+    width: auto;
+  }
+}
+
+@media (min-width: 860px) {
+  .app-shell {
+    padding: 48px 0;
+  }
+
+  .hero {
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 28px;
+    margin-bottom: 28px;
+  }
+
+  .date-card {
+    min-width: 180px;
+  }
+
+  .gratitude-form label {
+    grid-template-columns: 48px 1fr;
+    gap: 14px;
+  }
+
+  .gratitude-form label span {
+    width: 48px;
+    height: 48px;
+  }
+
+  textarea {
+    min-height: 92px;
+    border-radius: 18px;
+    padding: 18px;
+  }
+}

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dankbarkeit</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">Tägliches Ritual</p>
+          <h1 id="page-title">Drei Dinge, für die ich dankbar bin</h1>
+          <p class="intro">
+            Ein ruhiger Ort für kleine Augenblicke, die heute gut waren.
+          </p>
+        </div>
+        <div class="date-card" aria-label="Heutiges Datum">
+          <span id="weekday">Heute</span>
+          <strong id="dateLabel"></strong>
+        </div>
+      </section>
+
+      <section class="entry-panel" aria-labelledby="entry-title">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Heute</p>
+            <h2 id="entry-title">Meine drei Gedanken</h2>
+          </div>
+          <p id="saveStatus" class="save-status" role="status">Bereit</p>
+        </div>
+
+        <form id="gratitudeForm" class="gratitude-form">
+          <label>
+            <span>1</span>
+            <textarea
+              id="gratitude-1"
+              name="gratitude-1"
+              rows="3"
+              maxlength="180"
+              placeholder="Ich bin dankbar für..."
+            ></textarea>
+          </label>
+          <label>
+            <span>2</span>
+            <textarea
+              id="gratitude-2"
+              name="gratitude-2"
+              rows="3"
+              maxlength="180"
+              placeholder="Heute war schoen, weil..."
+            ></textarea>
+          </label>
+          <label>
+            <span>3</span>
+            <textarea
+              id="gratitude-3"
+              name="gratitude-3"
+              rows="3"
+              maxlength="180"
+              placeholder="Ein kleiner Moment, der guttat..."
+            ></textarea>
+          </label>
+
+          <div class="actions">
+            <button type="button" id="clearToday" class="button button-ghost">
+              Heute leeren
+            </button>
+            <button type="submit" class="button button-primary">
+              Speichern
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <section class="history-section" aria-labelledby="history-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Rückblick</p>
+            <h2 id="history-title">Meine letzten Einträge</h2>
+          </div>
+          <button type="button" id="exportEntries" class="button button-ghost">
+            Exportieren
+          </button>
+        </div>
+        <div id="historyList" class="history-list"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
